@@ -1,0 +1,45 @@
+{
+  "name": "shopify-ai-review-insights",
+  "version": "1.0.0",
+  "description": "Read a product review export and find what to fix: the products with the most unhappy reviews and, with Claude, the complaint themes, each backed by quotes checked against the review text.",
+  "main": "src/index.js",
+  "bin": {
+    "sari": "bin/sari.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "shopify",
+    "reviews",
+    "product-reviews",
+    "cro",
+    "ecommerce",
+    "claude",
+    "anthropic",
+    "ai"
+  ],
+  "license": "MIT",
+  "author": "Ecom Swift LLC",
+  "homepage": "https://github.com/Ecom-Swift-LLC/shopify-ai-review-insights",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ecom-Swift-LLC/shopify-ai-review-insights.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ecom-Swift-LLC/shopify-ai-review-insights/issues"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+# review exports and reports contain customer text; keep the samples only
+*.csv
+!examples/*.csv
+review-insights*.md
